@@ -1,4 +1,8 @@
 route_id,service_id,trip_id,trip_short_name,trip_headsign,direction_id
+BLORASURA,DAILY,KA462,462,Surabaya Pasarturi,1
+BLORASURA,DAILY,KA463,463,Cepu,0
+BLORASURA,DAILY,KA464,464,Surabaya Pasarturi,1
+BLORASURA,DAILY,KA465,465,Cepu,0
 SUPAS,DAILY,KA475,475,Probolinggo,0
 SUPAS,DAILY,KA476,476,Surabaya Kota,1
 SUPAS,DAILY,KA477,477,Pasuruan,0
