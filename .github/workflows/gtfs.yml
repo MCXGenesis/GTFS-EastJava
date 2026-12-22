@@ -3,7 +3,7 @@ name: Validate GTFS
 on:
   push:
     branches: [main]
-    tags: ['gapeka*']
+    tags: ['gtfs*']
   pull_request:
   workflow_dispatch:
 
