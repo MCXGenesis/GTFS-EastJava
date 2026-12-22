@@ -1,0 +1,86 @@
+name: Validate GTFS
+
+on:
+  push:
+    branches: [main]
+    tags: ['gapeka*']
+  pull_request:
+  workflow_dispatch:
+
+env:
+  VALIDATOR_VERSION: 7.1.0
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Download GTFS Validator
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/validator.jar" \
+            "https://github.com/MobilityData/gtfs-validator/releases/download/v$VALIDATOR_VERSION/gtfs-validator-$VALIDATOR_VERSION-cli.jar"
+
+      - name: Build and validate every feed
+        run: |
+          mkdir -p dist reports
+          failed=0
+          found=0
+          for agency in */agency.txt; do
+            [ -f "$agency" ] || continue
+            found=1
+            feed=$(dirname "$agency")
+            (cd "$feed" && zip -q "../dist/$feed.zip" *.txt)
+            java -jar "$RUNNER_TEMP/validator.jar" -i "dist/$feed.zip" -o "reports/$feed" -c id
+            report="reports/$feed/report.json"
+            jq -r '.notices[] | "\(.severity) \(.code) x\(.totalNotices)"' "$report"
+            errors=$(jq '[.notices[] | select(.severity == "ERROR")] | length' "$report")
+            if [ "$errors" -gt 0 ]; then
+              echo "::error::$feed has validation errors"
+              failed=1
+            fi
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "::error::No feed folders found"
+            failed=1
+          fi
+          exit $failed
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validation-reports
+          path: reports/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: feeds
+          path: dist/
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: feeds
+          path: dist
+
+      - name: Publish ZIPs to the release
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/*.zip --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/*.zip --title "$GITHUB_REF_NAME" --generate-notes
+          fi
