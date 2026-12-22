@@ -1,0 +1,13 @@
+stop_id,stop_code,stop_name,stop_lat,stop_lon
+SB,SB,Surabaya Kota,-7.243,112.742
+SGU,SGU,Surabaya Gubeng,-7.265,112.752
+WO,WO,Wonokromo,-7.302,112.739
+WR,WR,Waru,-7.35,112.729
+GDG,GDG,Gedangan,-7.39,112.728
+SDA,SDA,Sidoarjo,-7.456,112.713
+TGA,TGA,Tanggulangin,-7.5,112.702
+PR,PR,Porong,-7.54,112.695
+BG,BG,Bangil,-7.6,112.777
+PS,PS,Pasuruan,-7.638,112.912
+BYM,BYM,Bayeman,-7.737,113.135
+PB,PB,Probolinggo,-7.743,113.218

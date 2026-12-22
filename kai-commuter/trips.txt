@@ -1,0 +1,9 @@
+route_id,service_id,trip_id,trip_short_name,trip_headsign,direction_id
+SUPAS,DAILY,KA475,475,Probolinggo,0
+SUPAS,DAILY,KA476,476,Surabaya Kota,1
+SUPAS,DAILY,KA477,477,Pasuruan,0
+SUPAS,DAILY,KA478,478,Surabaya Kota,1
+SUPAS,DAILY,KA479,479,Pasuruan,0
+SUPAS,DAILY,KA480,480,Surabaya Kota,1
+SUPAS,DAILY,KA481,481,Probolinggo,0
+SUPAS,DAILY,KA482,482,Surabaya Kota,1

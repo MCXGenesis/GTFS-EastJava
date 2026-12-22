@@ -1,0 +1,1 @@
+It's an unofficial community feed. Data is gathered from Gapeka 2026

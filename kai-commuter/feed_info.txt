@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_version
+MCXGenesis (community feed),https://github.com/MCXGenesis,id,gapeka2026-v1
