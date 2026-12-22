@@ -16,6 +16,8 @@ The link always points to the latest release.
 
 | Line | Route | Trains |
 |---|---|---|
+| Blorasura | Cepu - Bojonegoro - Surabaya Pasarturi | KA 462-465 |
+| Arjonegoro | Bojonegoro - Surabaya Pasarturi - Sidoarjo | KA 466-474 |
 | SuPasPro | Surabaya Kota - Pasuruan - Probolinggo | KA 475-482 |
 
 More lines are planned.
