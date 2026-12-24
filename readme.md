@@ -22,6 +22,7 @@ The link always points to the latest release.
 | Arjonegoro | Bojonegoro - Surabaya Pasarturi - Sidoarjo | KA 466-474 |
 | SuPasPro | Surabaya Kota - Pasuruan - Probolinggo | KA 475-482 |
 | Jenggala | Indro / Babat - Surabaya - Sidoarjo / Mojokerto | KA 483-494, 496-506 |
+| Pandanwangi (operated by KAI) | Jember - Banyuwangi Kota - Ketapang | KA 507-510 |
 
 More lines are planned.
 

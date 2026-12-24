@@ -5,3 +5,4 @@ ARJONEGORO,KCI,Arjonegoro,Bojonegoro - Surabaya Pasarturi - Sidoarjo,2
 JENGGALA,KCI,Jenggala,Indro / Babat - Surabaya - Sidoarjo / Mojokerto,2
 DHOHO,KCI,Dhoho,Surabaya Kota - Kertosono - Blitar - Malang - Surabaya Kota,2
 PENATARAN,KCI,Penataran,Surabaya Kota - Malang - Blitar - Kertosono - Surabaya Kota,2
+PANDANWANGI,KAI,Pandanwangi,Jember - Banyuwangi Kota - Ketapang,2
