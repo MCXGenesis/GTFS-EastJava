@@ -6,3 +6,4 @@ JENGGALA,KCI,Jenggala,Indro / Babat - Surabaya - Sidoarjo / Mojokerto,2,C2185B,F
 DHOHO,KCI,Dhoho,Surabaya Kota - Kertosono - Blitar - Malang - Surabaya Kota,2,C62828,FFFFFF
 PENATARAN,KCI,Penataran,Surabaya Kota - Malang - Blitar - Kertosono - Surabaya Kota,2,1565C0,FFFFFF
 PANDANWANGI,KAI,Pandanwangi,Jember - Banyuwangi Kota - Ketapang,2,00695C,FFFFFF
+BIAS,KAI,BIAS,Caruban - Madiun - Ngawi - Solo - Bandara Adi Soemarmo,2,37474F,FFFFFF

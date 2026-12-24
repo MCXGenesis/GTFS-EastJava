@@ -23,6 +23,7 @@ The link always points to the latest release.
 | SuPasPro | Surabaya Kota - Pasuruan - Probolinggo | KA 475-482 |
 | Jenggala | Indro / Babat - Surabaya - Sidoarjo / Mojokerto | KA 483-494, 496-506 |
 | Pandanwangi (operated by KAI) | Jember - Banyuwangi Kota - Ketapang | KA 507-510 |
+| BIAS (operated by KAI) | Caruban - Madiun - Ngawi - Solo - Adi Soemarmo Airport | KA 595-604 |
 
 More lines are planned.
 
@@ -30,7 +31,7 @@ More lines are planned.
 
 - This project covers public transport that serves East Java.
 - A service is included if it stops at least once in East Java. Its full route is shown, including stops in other provinces (for example, Blorasura to Cepu in Central Java).
-- The rail feed currently covers local trains only. Intercity trains may be added later to the same feed.
+- - The rail feed currently covers local and airport trains only. Intercity trains may be added later to the same feed.
 
 ## Data source
 
