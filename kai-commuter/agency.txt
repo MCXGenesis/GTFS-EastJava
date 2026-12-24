@@ -1,2 +1,3 @@
 agency_id,agency_name,agency_url,agency_timezone,agency_lang
 KCI,KAI Commuter,https://kci.id,Asia/Jakarta,id
+KAI,Kereta Api Indonesia,https://www.kai.id,Asia/Jakarta,id
