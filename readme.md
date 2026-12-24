@@ -29,7 +29,8 @@ More lines are planned.
 ## Data source
 
 - Schedules are transcribed by hand from DJKA's official Gapeka 2026 document (Grafik Perjalanan Kereta Api), in effect since 1 December 2026.
-- Station coordinates © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+- Station coordinates and route shapes © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/). 
+- Route shapes and some station coordinates were taken from [DenShubi/Indonesian-Railway-](https://github.com/DenShubi/Indonesian-Railway-), with shapes renamed and limited to the trips in this feed.
 
 ## Known limitations
 
@@ -37,7 +38,6 @@ More lines are planned.
 - All trips are assumed to run every day.
 - The end date in `calendar.txt` is an assumption, not an official expiry date.
 - Stations that a train passes without stopping ("Ls") are left out of that trip.
-- There is no `shapes.txt` yet, so apps may draw straight lines between stations. Contributions are welcomed :)
 - There are no fares. Contributions are also welcomed :)
 
 ## Repository layout
@@ -70,4 +70,11 @@ Corrections are welcome. Please [open an issue](https://github.com/MCXGenesis/GT
 
 ## License
 
-No license has been chosen yet. The reuse terms of the source data still need to be confirmed.
+The GTFS data in this repository is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [LICENSE](LICENSE) for the full text.
+
+You may use, share and adapt the data, including commercially, if you:
+
+- credit "GTFS East Java" and "© OpenStreetMap contributors", and
+- share any adapted version of the database that you publish under the ODbL too.
+
+This license covers only the rights held by this project and OpenStreetMap contributors. Schedules are transcribed from DJKA's Gapeka 2026, whose reuse terms have not been confirmed.

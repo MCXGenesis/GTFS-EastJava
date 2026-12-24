@@ -1,0 +1,4 @@
+attribution_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+MCX,MCXGenesis (community feed),1,0,0,https://github.com/MCXGenesis/GTFS-EastJava
+OSM,"OpenStreetMap contributors (station coordinates and shapes, ODbL 1.0)",1,0,0,https://www.openstreetmap.org/copyright
+DSH,DenShubi/Indonesian-Railway- (route shapes and some coordinates),1,0,0,https://github.com/DenShubi/Indonesian-Railway-
