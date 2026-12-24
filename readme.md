@@ -61,7 +61,7 @@ A GitHub Actions workflow ([gtfs.yml](.github/workflows/gtfs.yml)) checks every 
 - It runs on pushes to `main`, on pull requests, on tags starting with `gtfs`, and on manual runs.
 - It fails if the validator reports any errors. Warnings are listed but do not fail the run.
 - Validation reports and built ZIP files are saved as workflow artifacts.
-- For `gapeka` tags, the ZIP files are attached to a release only after validation passes.
+- For `gtfs` tags, the ZIP files are attached to a release only after validation passes.
 
 Passing validation means the feed follows the format. It does not prove that the times or locations are correct.
 
