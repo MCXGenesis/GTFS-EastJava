@@ -26,6 +26,12 @@ The link always points to the latest release.
 
 More lines are planned.
 
+## Scope
+
+- This project covers public transport that serves East Java.
+- A service is included if it stops at least once in East Java. Its full route is shown, including stops in other provinces (for example, Blorasura to Cepu in Central Java).
+- The rail feed currently covers local trains only. Intercity trains may be added later to the same feed.
+
 ## Data source
 
 - Schedules are transcribed by hand from DJKA's official Gapeka 2026 document (Grafik Perjalanan Kereta Api), in effect since 1 December 2026.
