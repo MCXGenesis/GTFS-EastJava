@@ -16,6 +16,8 @@ The link always points to the latest release.
 
 | Line | Route | Trains |
 |---|---|---|
+| Dhoho | Surabaya Kota - Kertosono - Blitar - Malang - Surabaya Kota | KA 435-446, 448 |
+| Penataran | Surabaya Kota - Malang - Blitar - Kertosono - Surabaya Kota | KA 449-461 |
 | Blorasura | Cepu - Bojonegoro - Surabaya Pasarturi | KA 462-465 |
 | Arjonegoro | Bojonegoro - Surabaya Pasarturi - Sidoarjo | KA 466-474 |
 | SuPasPro | Surabaya Kota - Pasuruan - Probolinggo | KA 475-482 |
@@ -25,7 +27,8 @@ More lines are planned.
 
 ## Data source
 
-Schedules are transcribed by hand from DJKA's official Gapeka 2026 document (Grafik Perjalanan Kereta Api), in effect since 1 December 2026.
+- Schedules are transcribed by hand from DJKA's official Gapeka 2026 document (Grafik Perjalanan Kereta Api), in effect since 1 December 2026.
+- Station coordinates © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
 
 ## Known limitations
 
