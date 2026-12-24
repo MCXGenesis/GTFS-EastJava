@@ -1,2 +1,2 @@
-feed_publisher_name,feed_publisher_url,feed_lang,feed_version
-MCXGenesis (community feed),https://github.com/MCXGenesis,id,gapeka2026-v1
+feed_publisher_name,feed_publisher_url,feed_lang,feed_version,feed_start_date,feed_end_date,feed_contact_url
+MCXGenesis (community feed),https://github.com/MCXGenesis,id,gapeka2026,20261201,20281130,https://github.com/MCXGenesis/GTFS-EastJava/issues
