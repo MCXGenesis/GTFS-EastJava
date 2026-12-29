@@ -1,0 +1,2 @@
+fare_id,price,currency_type,payment_method,transfers,agency_id,transfer_duration
+SBY_REGULAR,5000,IDR,0,,SB,7200

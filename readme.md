@@ -50,7 +50,8 @@ More lines are planned.
 ## Repository layout
 
 ```
-kai-commuter/           GTFS text files for KAI Commuter
+bus/                    GTFS text files for buses
+rail/                   GTFS text files for trains
 .github/workflows/      Validation and release workflow
 ```
 

@@ -1,0 +1,3 @@
+attribution_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+MCX,MCXGenesis (community feed),1,0,0,https://github.com/MCXGenesis/GTFS-EastJava
+OSM,"OpenStreetMap contributors (stop coordinates, ODbL 1.0)",1,0,0,https://www.openstreetmap.org/copyright

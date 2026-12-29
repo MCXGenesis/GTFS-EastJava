@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_version,feed_start_date,feed_end_date,feed_contact_url
+MCXGenesis (community feed),https://github.com/MCXGenesis,id,fdts-v5.6,20261202,20271231,https://github.com/MCXGenesis/GTFS-EastJava/issues
